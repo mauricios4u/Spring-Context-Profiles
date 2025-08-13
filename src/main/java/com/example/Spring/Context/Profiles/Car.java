@@ -1,0 +1,25 @@
+package com.example.Spring.Context.Profiles;
+
+import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Component;
+
+/**
+ *
+ * @author Mauricio
+ */
+@Component
+@Qualifier("carBean")
+public class Car implements Vehicle{
+
+    @Override
+    public void start() {
+        System.out.println("Car started");
+    }
+
+    @Override
+    public void stop() {
+        System.out.println("Car stoped");
+    }
+    
+    
+}
